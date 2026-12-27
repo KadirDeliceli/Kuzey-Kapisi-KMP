@@ -262,7 +262,7 @@ actual class SesKaydedici actual constructor() {
     private var durdurmaBeklemede = false
 
     // serbestBirak()'ta kapatılır — yoksa her sohbet açılışında yeni bir
-    // "onchange" dinleyicisi kurulup öncekinin canlı kalması birikirdi.
+    // "onchange" dinleyicisi kurulup öncekinin canlı kalması birikirdi..
     private var izinAbonesi: JsIzinAbonesi? = null
 
     init {
